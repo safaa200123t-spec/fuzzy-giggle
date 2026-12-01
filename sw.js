@@ -1,10 +1,12 @@
-const CACHE_NAME = "smart-doctor-web-v1";
+const CACHE_NAME = "smart-doctor-web-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon-192.png",
+  "./icon-512.png",
   "./icon-maskable-512.png",
+  "./apple-touch-icon.png",
 ];
 
 self.addEventListener("install", (event) => {
